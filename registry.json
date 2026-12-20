@@ -6,10 +6,10 @@
       "name": "服务商余额",
       "description": "统一管理AI服务商余额",
       "author": "K1ngLC",
-      "repository": "https://github.com/your-name/example-plugin",
+      "repository": "https://github.com/K1ngLC/cpa-provider-balance",
       "version": "1.0.0",
-      "logo": "https://example.com/logo.png",
-      "homepage": "https://github.com/your-name/example-plugin",
+      "logo": "https://raw.githubusercontent.com/K1ngLC/cpa-provider-balance/main/logo.jpg",
+      "homepage": "https://github.com/K1ngLC/cpa-provider-balance",
       "license": "MIT",
       "tags": ["provider", "balance", "ai"]
     }
