@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "plugins": [
+    {
+      "id": "cpa-provider-balance",
+      "name": "服务商余额",
+      "description": "统一管理AI服务商余额",
+      "author": "K1ngLC",
+      "repository": "https://github.com/your-name/example-plugin",
+      "version": "1.0.0",
+      "logo": "https://example.com/logo.png",
+      "homepage": "https://github.com/your-name/example-plugin",
+      "license": "MIT",
+      "tags": ["provider", "balance", "ai"]
+    }
+  ]
+}
