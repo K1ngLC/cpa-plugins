@@ -11,7 +11,7 @@
       "logo": "https://raw.githubusercontent.com/K1ngLC/cpa-provider-balance/main/logo.jpg",
       "homepage": "https://github.com/K1ngLC/cpa-provider-balance",
       "license": "MIT",
-      "tags": ["provider", "balance", "ai"]
+      "tags": ["provider", "balance"]
     }
   ]
 }
